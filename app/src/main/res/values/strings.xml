@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Equation Survivor</string>
+    <string name="game_title_top">EQUATION</string>
+    <string name="game_title_sub">LAST SURVIVOR</string>
+    <string name="game_tagline">Your Equation. Your Survival. Your Game.</string>
+    <string name="btn_play">ENTER ARENA</string>
+    <string name="btn_resume_run">RESUME SAVED RUN</string>
+    <string name="btn_skill_tree">SKILL TREE</string>
+    <string name="btn_codex">CODEX</string>
+    <string name="btn_settings">SETTINGS</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_save_exit">Save &amp; Exit</string>
+    <string name="btn_restart">Restart Run</string>
+    <string name="btn_quit_menu">Abandon Run</string>
+    <string name="cd_hero_art">Equation Last Survivor Key Art</string>
+    <string name="cd_app_emblem">Equation Emblem</string>
+    <string name="cd_pause_game">Pause game</string>
+    <string name="cd_back_nav">Navigate back</string>
+    <string name="cd_special_ability">Activate special ability</string>
+</resources>

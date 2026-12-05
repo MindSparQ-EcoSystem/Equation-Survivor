@@ -1,0 +1,253 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// Collection: users
+// Document ID: {userId} (Firebase Auth UID)
+// Fields:
+//   - userId: string (required, matches path userId)
+//   - displayName: string (required, 1..80)
+//   - email: string (optional, 0..120)
+//   - photoUrl: string (optional, 0..300)
+//   - totalCoins: int (required, >= 0)
+//   - equippedArmorId: string (required, 1..40)
+//   - ownedArmorIds: list<string> (required, size <= 20)
+//   - unlockedCharacterIds: list<string> (required, size <= 20)
+//   - unlockedWorldIds: list<string> (required, size <= 20)
+//   - permanentUpgradeLevels: map (required, size <= 30)
+//   - totalKills: int (required, >= 0)
+//   - totalVictories: int (required, >= 0)
+//   - voiceLanguage: string (required, BILINGUAL|NEPALI|ENGLISH|HINDI)
+//   - createdAt: timestamp (required, immutable)
+//   - updatedAt: timestamp (required)
+//
+// Collection: coop_rooms
+// Document ID: {roomId} (6-char uppercase alphanumeric code)
+// Fields:
+//   - hostUid, hostName, guestUid (optional), guestName (optional), memberUids (size 1..2)
+//   - status: WAITING|PLAYING|ROUND_CLEAR|FINISHED
+//   - worldId, stageNumber, stageSeed
+//   - bossName, bossHp, bossMaxHp, bossDefeated
+//   - hostKills, guestKills, hostCoins, guestCoins
+//   - hostX, hostY, hostHp, hostMaxHp, hostFacingRight, hostArmorId
+//   - guestX, guestY, guestHp, guestMaxHp, guestFacingRight, guestArmorId
+//   - createdAt (immutable), updatedAt
+//
+// Collection: coop_rooms/{roomId}/voice_messages
+// Document ID: {messageId}
+// Fields:
+//   - senderUid, senderName, memberUids (size 1..2), kind (AUDIO|QUICK_CALL),
+//     text (0..140), audioBase64 (0..140000), sampleRate (4000..24000), createdAt
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidVoiceLanguage(lang) {
+      return lang in ['BILINGUAL', 'NEPALI', 'ENGLISH', 'HINDI'];
+    }
+
+    function isValidUserProfile(data) {
+      return data.keys().hasAll([
+        'userId', 'displayName', 'totalCoins', 'equippedArmorId',
+        'ownedArmorIds', 'unlockedCharacterIds', 'unlockedWorldIds',
+        'permanentUpgradeLevels', 'totalKills', 'totalVictories',
+        'voiceLanguage', 'createdAt', 'updatedAt'
+      ])
+      && data.keys().hasOnly([
+        'userId', 'displayName', 'email', 'photoUrl', 'totalCoins',
+        'equippedArmorId', 'ownedArmorIds', 'unlockedCharacterIds',
+        'unlockedWorldIds', 'permanentUpgradeLevels', 'totalKills',
+        'totalVictories', 'voiceLanguage', 'createdAt', 'updatedAt'
+      ])
+      && data.userId is string && data.userId.size() > 0 && data.userId.size() <= 128
+      && data.displayName is string && data.displayName.size() > 0 && data.displayName.size() <= 80
+      && (!('email' in data) || (data.email is string && data.email.size() <= 120))
+      && (!('photoUrl' in data) || (data.photoUrl is string && data.photoUrl.size() <= 300))
+      && data.totalCoins is int && data.totalCoins >= 0 && data.totalCoins <= 100000000
+      && data.equippedArmorId is string && data.equippedArmorId.size() > 0 && data.equippedArmorId.size() <= 40
+      && data.ownedArmorIds is list && data.ownedArmorIds.size() <= 20
+      && data.unlockedCharacterIds is list && data.unlockedCharacterIds.size() <= 20
+      && data.unlockedWorldIds is list && data.unlockedWorldIds.size() <= 20
+      && data.permanentUpgradeLevels is map && data.permanentUpgradeLevels.size() <= 30
+      && data.totalKills is int && data.totalKills >= 0
+      && data.totalVictories is int && data.totalVictories >= 0
+      && data.voiceLanguage is string && isValidVoiceLanguage(data.voiceLanguage)
+      && data.createdAt is timestamp && data.createdAt <= request.time
+      && data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidRoomStatus(status) {
+      return status in ['WAITING', 'PLAYING', 'ROUND_CLEAR', 'FINISHED'];
+    }
+
+    function isValidCoopRoom(data) {
+      return data.keys().hasAll([
+        'hostUid', 'hostName', 'memberUids', 'status', 'worldId',
+        'stageNumber', 'stageSeed', 'bossName', 'bossHp', 'bossMaxHp',
+        'bossDefeated', 'hostKills', 'guestKills', 'hostCoins', 'guestCoins',
+        'hostX', 'hostY', 'hostHp', 'hostMaxHp', 'hostFacingRight', 'hostArmorId',
+        'guestX', 'guestY', 'guestHp', 'guestMaxHp', 'guestFacingRight', 'guestArmorId',
+        'createdAt', 'updatedAt'
+      ])
+      && data.keys().hasOnly([
+        'hostUid', 'hostName', 'guestUid', 'guestName', 'memberUids', 'status', 'worldId',
+        'stageNumber', 'stageSeed', 'bossName', 'bossHp', 'bossMaxHp',
+        'bossDefeated', 'hostKills', 'guestKills', 'hostCoins', 'guestCoins',
+        'hostX', 'hostY', 'hostHp', 'hostMaxHp', 'hostFacingRight', 'hostArmorId',
+        'guestX', 'guestY', 'guestHp', 'guestMaxHp', 'guestFacingRight', 'guestArmorId',
+        'createdAt', 'updatedAt'
+      ])
+      && data.hostUid is string && data.hostUid.size() > 0 && data.hostUid.size() <= 128
+      && data.hostName is string && data.hostName.size() > 0 && data.hostName.size() <= 60
+      && (!('guestUid' in data) || (data.guestUid is string && data.guestUid.size() <= 128))
+      && (!('guestName' in data) || (data.guestName is string && data.guestName.size() <= 60))
+      && data.memberUids is list && data.memberUids.size() >= 1 && data.memberUids.size() <= 2
+      && data.memberUids[0] == data.hostUid
+      && data.status is string && isValidRoomStatus(data.status)
+      && data.worldId is string && data.worldId.size() > 0 && data.worldId.size() <= 40
+      && data.stageNumber is int && data.stageNumber >= 1 && data.stageNumber <= 99
+      && data.stageSeed is int
+      && data.bossName is string && data.bossName.size() <= 80
+      && data.bossHp is number && data.bossHp >= 0
+      && data.bossMaxHp is number && data.bossMaxHp >= 1
+      && data.bossDefeated is bool
+      && data.hostKills is int && data.hostKills >= 0
+      && data.guestKills is int && data.guestKills >= 0
+      && data.hostCoins is int && data.hostCoins >= 0
+      && data.guestCoins is int && data.guestCoins >= 0
+      && data.hostX is number && data.hostY is number
+      && data.hostHp is number && data.hostHp >= 0
+      && data.hostMaxHp is number && data.hostMaxHp >= 1
+      && data.hostFacingRight is bool
+      && data.hostArmorId is string && data.hostArmorId.size() > 0 && data.hostArmorId.size() <= 40
+      && data.guestX is number && data.guestY is number
+      && data.guestHp is number && data.guestHp >= 0
+      && data.guestMaxHp is number && data.guestMaxHp >= 1
+      && data.guestFacingRight is bool
+      && data.guestArmorId is string && data.guestArmorId.size() > 0 && data.guestArmorId.size() <= 40
+      && data.createdAt is timestamp && data.createdAt <= request.time
+      && data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isJoinCoopAction() {
+      return existing().status == 'WAITING'
+        && existing().memberUids.size() == 1
+        && request.auth.uid != existing().hostUid
+        && ('guestUid' in incoming()) && incoming().guestUid == request.auth.uid
+        && incoming().memberUids == [existing().hostUid, request.auth.uid]
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'guestUid', 'guestName', 'memberUids', 'guestArmorId',
+          'guestHp', 'guestMaxHp', 'updatedAt'
+        ]);
+    }
+
+    function isHostCoopUpdate() {
+      return request.auth.uid == existing().hostUid
+        && incoming().memberUids == existing().memberUids
+        && (!('guestUid' in existing()) || incoming().guestUid == existing().guestUid)
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'status', 'worldId', 'stageNumber', 'stageSeed',
+          'bossName', 'bossHp', 'bossMaxHp', 'bossDefeated',
+          'hostKills', 'hostCoins', 'hostX', 'hostY',
+          'hostHp', 'hostMaxHp', 'hostFacingRight', 'hostArmorId',
+          'updatedAt'
+        ]);
+    }
+
+    function isGuestCoopUpdate() {
+      return ('guestUid' in existing())
+        && request.auth.uid == existing().guestUid
+        && incoming().memberUids == existing().memberUids
+        && incoming().guestUid == existing().guestUid
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'bossHp', 'bossDefeated', 'guestKills', 'guestCoins',
+          'guestX', 'guestY', 'guestHp', 'guestMaxHp',
+          'guestFacingRight', 'guestArmorId', 'status', 'updatedAt'
+        ]);
+    }
+
+    function isValidVoiceMessage(data) {
+      return data.keys().hasAll([
+        'senderUid', 'senderName', 'memberUids', 'kind',
+        'text', 'audioBase64', 'sampleRate', 'createdAt'
+      ])
+      && data.keys().hasOnly([
+        'senderUid', 'senderName', 'memberUids', 'kind',
+        'text', 'audioBase64', 'sampleRate', 'createdAt'
+      ])
+      && data.senderUid is string && data.senderUid.size() > 0 && data.senderUid.size() <= 128
+      && data.senderName is string && data.senderName.size() > 0 && data.senderName.size() <= 60
+      && data.memberUids is list && data.memberUids.size() >= 1 && data.memberUids.size() <= 2
+      && data.kind in ['AUDIO', 'QUICK_CALL']
+      && data.text is string && data.text.size() <= 140
+      && data.audioBase64 is string && data.audioBase64.size() <= 140000
+      && data.sampleRate is int && data.sampleRate >= 4000 && data.sampleRate <= 24000
+      && data.createdAt is timestamp && data.createdAt <= request.time;
+    }
+
+    match /users/{userId} {
+      allow read: if isOwner(userId);
+      allow create: if isOwner(userId)
+        && isValidUserProfile(incoming())
+        && incoming().userId == userId;
+      allow update: if isOwner(userId)
+        && isValidUserProfile(incoming())
+        && incoming().userId == existing().userId
+        && incoming().createdAt == existing().createdAt;
+      allow delete: if isOwner(userId);
+    }
+
+    match /coop_rooms/{roomId} {
+      allow get: if isSignedIn() && (
+        request.auth.uid in existing().memberUids
+        || (existing().status == 'WAITING' && existing().memberUids.size() == 1)
+      );
+      allow list: if isSignedIn() && request.auth.uid in resource.data.memberUids;
+      allow create: if isSignedIn()
+        && roomId.matches('^[A-Z0-9]{6}$')
+        && incoming().hostUid == request.auth.uid
+        && incoming().memberUids == [request.auth.uid]
+        && incoming().status == 'WAITING'
+        && isValidCoopRoom(incoming());
+      allow update: if isSignedIn()
+        && isValidCoopRoom(incoming())
+        && incoming().hostUid == existing().hostUid
+        && incoming().createdAt == existing().createdAt
+        && (isJoinCoopAction() || isHostCoopUpdate() || isGuestCoopUpdate());
+      allow delete: if isSignedIn() && request.auth.uid == existing().hostUid;
+
+      match /voice_messages/{messageId} {
+        allow get, list: if isSignedIn() && request.auth.uid in resource.data.memberUids;
+        allow create: if isSignedIn()
+          && incoming().senderUid == request.auth.uid
+          && request.auth.uid in incoming().memberUids
+          && isValidVoiceMessage(incoming());
+        allow update, delete: if false;
+      }
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

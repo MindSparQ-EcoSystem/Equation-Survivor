@@ -1,0 +1,1028 @@
+# **GAME DEVELOPMENT MASTER PLAN**
+
+# **EQUATION: LAST SURVIVOR**
+
+
+
+Offline-first
+
+Bullet Heaven / Auto-Shooter
+
+Long-term progression
+
+
+
+**Tagline: Your Equation. Your Survival. Your Game.**
+
+मेरो प्रस्तावमा यो सामान्य Vampire Survivors clone मात्र हुनुहुँदैन। हामी एउटा यस्तो professional-level 2D Bullet Heaven / Roguelite Survival Game बनाउँछौँ, जसमा खेलाडीले हजारौँ शत्रुहरूको सामना गर्दै आफ्नो character, weapons, abilities र skills क्रमशः शक्तिशाली बनाउँदै लैजान्छ।
+
+यसको मुख्य उद्देश्य:
+
+- अहिले पूर्ण रूपमा Offline खेल्न मिल्ने।
+- इन्टरनेट, Login वा Account आवश्यक नपर्ने।
+- पछि Online Multiplayer, Leaderboard र Cloud Save थप्न मिल्ने।
+- लामो समयसम्म खेल्न सकिने Campaign र Endless Mode।
+- प्रत्येक पटक खेल्दा फरक Weapon Combination र Upgrade Strategy।
+- कम RAM र CPU प्रयोग गरेर पनि स्मूथ चल्ने।
+- Desktop बाट सुरु गरेर भविष्यमा Android मा विस्तार गर्न सकिने।
+- Professional UI/UX, Sound Design, Animations र Visual Effects।
+
+[Vampire Survivors is the best $5 you can spend on Xbox and PC right now | Windows Central](https://images.openai.com/static-rsc-4/Jrf2Ui1mNhoN0b9muq_rMLkm97rktKdXs2_WqoZb0wTiXHOse_K8jIWlL0Pguze1BwtCnN0Ce8XnysU9hiOoE8XfWo0_1kKIqIqPf3Kf8cxNU395Y43Ouj1lYhpj_eNVkG8JNsxpsr22qzYYRfY1UbC8lTFt4OohiDOwaAYL9eA?purpose=inline)
+
+[HoloCure | TechRaptor](https://images.openai.com/static-rsc-4/xdnvz6IhGsc7Gt2phFBfMm53zxvbVGtBPi8MbG_7uokkxqVOCkL5PIxn9cfT4cdq4uE9UngNZEy2NtbfT_2b6tYHeRw1Kk8C2inq9iYCdzRPVvOGXX1IiffLSPsPmAIi8s9113VH72RAtqazVNcjHagSCJKjtyaQT82suy4W0po?purpose=inline)
+
+[20 Minutes Till Dawn on Steam](https://images.openai.com/static-rsc-4/awntHNJvznmO18VvaghflA3BpUhLMSNNb0Auiv6YLDsUtrdFW-Zj_KFK8U5sgbpwKFy3heVN8vrgaKgxaPOM1ofRF4tnzgYnazK7kj2lCJLnTgQeLMf03itCeWkkOo_C--lFrU34gNobDUrY2QEBabhFclOnWdTblgpAbptD6Pg?purpose=inline)
+
+12
+
+# **1. Game को मुख्य Concept**
+
+हामी एउटा काल्पनिक संसार बनाउँछौँ जहाँ एउटा रहस्यमय ऊर्जा प्रणालीले संसारका विभिन्न Dimension हरूलाई संक्रमित गरेको हुन्छ।
+
+खेलाडीले एउटा Survivor Character नियन्त्रण गर्छ। संसारका विभिन्न क्षेत्रहरूमा प्रवेश गर्दै संक्रमित प्राणी, Monsters, Bosses र शक्तिशाली शत्रुहरूलाई पराजित गर्नुपर्छ।
+
+Character आफैँले आफ्नो Weapon प्रयोग गर्छ। खेलाडीले मुख्यतः:
+
+1. Movement नियन्त्रण गर्छ।
+2. Enemy बाट बच्ने रणनीति बनाउँछ।
+3. XP Collect गर्छ।
+4. Level Up हुँदा Upgrade छनोट गर्छ।
+5. Weapon र Passive Abilities मिलाउँछ।
+6. Boss लाई पराजित गर्छ।
+7. नयाँ Level, Character र Equipment Unlock गर्छ।
+
+**मुख्य Gameplay Loop**
+
+**ENTER ARENA**
+
+नयाँ Mission सुरु
+
+**SURVIVE & FIGHT**
+
+Automatic weapons र Enemy Waves
+
+**COLLECT XP & LOOT**
+
+Experience, Coins र Resources
+
+**LEVEL UP & EVOLVE**
+
+नयाँ Skills र Weapon Evolution
+
+**BOSS BATTLE / SURVIVAL**
+
+Mission पूरा वा Endless Survival
+
+**UNLOCK & REPLAY**
+
+# **2. Game Modes**
+
+गेममा कम्तीमा यी ६ वटा Mode राख्नुपर्छ।
+
+| Mode           | Gameplay                 |
+| -------------- | ------------------------ |
+| Story Campaign | कथामा आधारित Mission     |
+| Survival Mode  | निश्चित समयसम्म बाँच्ने  |
+| Endless Mode   | अनन्त Enemy Waves        |
+| Boss Rush      | लगातार Boss Fight        |
+| Challenge Mode | विशेष कठिन Challenges    |
+| Training Mode  | Weapons र Skills परीक्षण |
+
+### **Game Duration**
+
+| Gameplay     | Target Duration |
+| ------------ | --------------- |
+| Quick Run    | 5–10 मिनेट      |
+| Standard Run | 15–20 मिनेट     |
+| Long Run     | 25–35 मिनेट     |
+| Endless      | Unlimited       |
+| Boss Rush    | 10–20 मिनेट     |
+
+गेममा Save-and-Resume राख्ने भएकाले लामो Run बीचमै बन्द गरेर पछि पुनः सुरु गर्न मिल्छ।
+
+# **3. World Design: पाँच मुख्य Levels**
+
+गेमलाई सानो Arena मा सीमित नगरी पाँचवटा फरक वातावरण, Enemy Ecosystem र Boss Mechanics भएको Campaign बनाउने।
+
+[Pixel Art Halloween Backgrounds DALL·E Prompt | PromptBase](https://images.openai.com/static-rsc-4/-KrVZm8MXNhwpCNvl39YPC1pZelhynKhWHhiPdy3azKwOCErNt06pwHRDbWpHxKu5NSjwcvDK-ESKpWMqDX-P8e2s-5jXZrdpmMkl6X6ls0BZwiyiTV1OtgfOxX57lcqFvliE5Agfph6LYA1yu6tcYfe0ETf6_Iade2lxClQ5Fk?purpose=inline)
+
+**LEVEL 01 — The Forgotten Forest**
+
+Beginner
+
+- समय: 15 मिनेट
+- Enemy: Corrupted Wolves, Infected Roots, Shadow Bats
+- Mini Boss: Forest Guardian
+- Final Boss: Ancient Treant
+- Unlock: Fireball Weapon
+
+[Hell Tileset 16x16 Pixelart \[Rogue Adventure\] by ELV Games](https://images.openai.com/static-rsc-4/BKSgnBrgfrV-u0EPO_KvqQGSnAzx2CkRvpJNT6-R1qG93-qbv5Fb0P-pU2OuctolgtZUB4PfGJU8RTSfz8pH-5qTfQwG4kZy4hXIIgoUVZfx0iPA_E5j-UAvV6b_c9SAIZzsrxwTSguCWURJFq4CjeGrARxLQhG2cnT8AZYCfs8?purpose=inline)
+
+**LEVEL 02 — Inferno Wasteland**
+
+Intermediate
+
+- समय: 20 मिनेट
+- Enemy: Lava Golem, Fire Imp, Magma Beast
+- Mini Boss: Flame Brute
+- Final Boss: Infernal Titan
+- Unlock: Flame Aura
+
+[Ice Age Top-Down Pixel Art Dungeon - ChatbotsPlace](https://images.openai.com/static-rsc-4/m2g5ogRuTS_F1Xr2gyKIIVTVr976SXdBIaxu6q3Q_4Hrqw2f_ne6nHFe2GiQxD6IUUayxYzLPBKlj1q8tNSVb9sAbf-dlbsqKAOY1eC4IzoYSmOKPsQqJ1FTqxxjAoDdymLGtw3r9bV-BgbJOMDj0sK3TzZJs6fLllZpLXEwbkI?purpose=inline)
+
+**LEVEL 03 — Frozen Abyss**
+
+Advanced
+
+- समय: 25 मिनेट
+- Enemy: Ice Wraith, Frost Spider, Frozen Knight
+- Mini Boss: Frost Reaper
+- Final Boss: The Ice Queen
+- Unlock: Frost Nova
+
+[66 Cyberpunk City Battlemap Bundle for Rpg,maps for Dungeons & Dragons,cyberpunk Battle Maps,dnd Map, Digital Rpg Map, High Quality Maps - Etsy](https://images.openai.com/static-rsc-4/ZZWVMIU-MArZM6elyH4h8vyVvStyvHUonkcNiwl53yyOUe5UQRxwhm3Aq9L5Pd7tBg42Ld8A7NDYxzp_NmiRkx0Y9ZLA5XgX_2fI22np3Oi46yo6bIGUBWYPcpW5Lc8wHN7Bt7D5-ATTmlAYYaBD7UG9oLsbW0yW5riBupgC-8E?purpose=inline)
+
+**LEVEL 04 — Cybernetic Ruins**
+
+Expert
+
+- समय: 30 मिनेट
+- Enemy: Drones, Cyborgs, Mutant Machines
+- Mini Boss: War Machine
+- Final Boss: The Core AI
+- Unlock: Plasma Cannon
+
+[The Maw Geographic Location in Irkalla | World Anvil](https://images.openai.com/static-rsc-4/UjDl1KD6nRgmumXD7jdcPrS2DCUCkvr_K396e0VfLBpdvuOtoWH17iRxZncjQP4vn_sAt9H24IYO50G0791kW9lZ4pJeB7fwyvM-KNjdQ0te3i5ekeFDLafqshsD9drXxzpub_Ch14oHGbEom7h1YX0qJyZArBoYpyU9h9WB8Yc?purpose=inline)
+
+**LEVEL 05 — The Void Dimension**
+
+Nightmare
+
+- समय: 35 मिनेट
+- Enemy: Void Stalker, Cosmic Horror, Dimension Breaker
+- Mini Boss: Void Sentinel
+- Final Boss: The Eternal Entity
+- Unlock: Void Energy और Endless Mode
+
+प्रत्येक Level मा फरक Map Layout, Enemy Spawn Pattern, Environmental Hazards, Music र Boss Mechanics हुनुपर्छ। केवल Background परिवर्तन गरेर Level बनाउनु हुँदैन।
+
+**Long-term Expansion:** पाँच मुख्य Level पछि New Game+, Secret Dimension, Nightmare Difficulty र Procedural Arenas थप्न सकिने संरचना बनाउने।
+
+# **4. Character System**
+
+गेममा कम्तीमा ८ वटा Unlockable Characters राखौँ। प्रत्येकको आफ्नै विशेषता र Starting Weapon हुनुपर्छ।
+
+[8-Direction Pixel Art Archer character Pack by Tiki-Ted](https://images.openai.com/static-rsc-4/XoZgt3oBzFs1JqALxzn9_W0VXKX000ru6Xn5ZuMX6iMrJTcJYsszgYZls5hYsd-6_eQPGB6AXPyECwKeKLd79WovWUS8NxWp6NIy4QIZR2nvnk7RARHbnYeHCLyevmjtO2l3Y2iwhXefsrwL2F0hkJS3yAysYjKQvnVVFI59VKc?purpose=inline)
+
+**1. Ranger**
+
+Balanced character
+
+Starting weapon: Arrow Storm
+
+[Fire Mage Pixel Art, HD Png Download  - kindpng](https://images.openai.com/static-rsc-4/oMn-rVs9yPBefFIrzQmyvsJkIG62vZTQQlbgcfKTFXfTS5jAix5lgRW5FIt8SxSVBMX9x6j7mdQDi62hBLy4WmpA-suWTkEuwdIQ6TA-Ymmy9wD-Ou-IKX3-Y13bVXSCW3Z58B219QfF4EpKX7MP0zvifO6_mzMVLBaX5TQZVVM?purpose=inline)
+
+**2. Pyromancer**
+
+Fire damage specialist
+
+Starting weapon: Fireball
+
+[Imposing Evil Knight Pixel Art Sprite Sheet](https://images.openai.com/static-rsc-4/QVfjIUh8kij82Tpsn1mdoVbxDWjNAKT3X3xWZJ5uk0mKwG_XPPr6qdaJSYzHEKq10mJS4yM5iJ0-9iz3Nr45wHvukwZx_FkD_nWbeWRKNj4JS9Mzs4sGg6dhheekaBcUXtTTXWYnpRhj8yvHPyra18vJrHHvZVJ3d0fRy8v0L5s?purpose=inline)
+
+**3. Shadow Knight**
+
+Defensive fighter
+
+Starting weapon: Shadow Blade
+
+[rpg maker, character portrait of a | Fanart](https://images.openai.com/static-rsc-4/kM66zgDMzUSBuG8EmmIy2oHI3toO8tNEds_w7ZLmHUDpLW0MpCVImGLrzUXmV7V_I_ggYvFzNTI57vKOUu61BnpIjZqpi65m-ewKCYID0tCTQWn4DJmHsAGcP2suFhLoaw9CplERAvhePwZxtoJFW7QaZ6mzLvF6Hm4SPcE2fkU?purpose=inline)
+
+**4. Cyber Hunter**
+
+Critical damage specialist
+
+Starting weapon: Plasma Gun
+
+[Right-Hand-Man's Gallery  - Pixilart](https://images.openai.com/static-rsc-4/qP9DES-rcYpPkSDuHTwBJqnvrjpXlxbztBSbcrm86AZmTwn51zKnJIugtANg0aU6QhhLQgusUyHXFj7S6yWVm4wUaq6pnZtQNKaiwrTFo4FlYt7GkwPV33fv2Hq1cOfnE9ZjMMGpSypeRtbii0Tic-qdr8KzKgzMnpGf_CSbHMU?purpose=inline)
+
+**5. Frost Mage**
+
+Area control specialist
+
+Starting weapon: Ice Nova
+
+[Ninja Kiwi Games (@ninjakiwigames) on X](https://images.openai.com/static-rsc-4/VSTn9cern-GvP3vO5R_qvZPaHEjbBS62Z7KIDf7MYVJYI1wlVBYFTuBLWOPoQ_icpRdwILnBRTPQpV7zpgkyeUZkbWj9ycVaHV6bfm--Mj6oBjZt8ULRMAk2eoVayxbQ12gqbBEnbhS5jgeXpgjKmrsepjbsxE9mrtLDsmL6WJY?purpose=inline)
+
+**6. Engineer**
+
+Summon and turret specialist
+
+Starting weapon: Auto Turret
+
+[NuelSquare (@NuelSquare) on X](https://images.openai.com/static-rsc-4/0p9DmZMDEFcaj100DVIcvH-Sta2OoyqBGBf91yTBOMktFTMHbsTTGYG4JIwNmS6hk3BikK00enUXgrVg0YP0DmTjRiQFcb7gALKodobExqcEoRdo2DSe8ubM_PXMEaXJ22pE3laZCZENrYt_cKmhzU2VZx9-Zqfch4PBLKBZQJo?purpose=inline)
+
+**7. Void Walker**
+
+Energy manipulation
+
+Starting weapon: Void Orb
+
+[NuelSquare (@NuelSquare) on X](https://images.openai.com/static-rsc-4/r1reGREIgyslzo2NV7eL2OFJyDQSOoEy3hCJTkzhOOea6s4fP-CAAI7FgwCI2CmPn8ubpAbo7yyRWLWulAgdfN8A2qQX-TyY3p2UaxXSHtP68aHT6nAQNtdZZCp32dqcMlIV1mfcteIaUJ_2joDMhOgkuZ0FwxK3YdYy0KVWgXs?purpose=inline)
+
+**8. Eternal One**
+
+Late-game legendary character
+
+Starting weapon: Celestial Beam
+
+Character progression:
+
+- Character Level
+- Health
+- Movement Speed
+- Damage Bonus
+- Critical Chance
+- Armor
+- Cooldown Reduction
+- Luck
+- Special Ability
+
+Character हरूलाई केवल Damage को आधारमा फरक नबनाउने। उनीहरूको Playstyle नै फरक हुनुपर्छ।
+
+# **5. Weapon & Evolution System**
+
+गेमको सबैभन्दा महत्वपूर्ण भाग Weapon System हो।
+
+हामी सुरुवातमा १२ वटा Base Weapons र तिनका Evolution बनाउँछौँ।
+
+["Fireball" Art Print for Sale by Pixelblaster | Redbubble](https://images.openai.com/static-rsc-4/yUoQ3RpUh_b3NQ8P5feqS958GvzwAQv5sa1SaNlpeFeAmEvbn0RT7EV6I1y_Mxaxx63_WoGmmnxOuMrdY6_BlqYpYKlrQBUVRri8Jv0jKEzOXzbCtE4sowTAo5LCnQ8SrPDxv-cX7l8W-Oc189xcfn6tWKGMGw3YZkk2tePSNKc?purpose=inline)
+
+[Steam：Primordio](https://images.openai.com/static-rsc-4/ZgcmADjnP-C4nCIBJxRdO8jRKlY_AKrfmfsHHEccvddHI526Gfvr0HgHhb_P_Ejm8I7X3PO0n3B_D5dKJHk6DZfBk9zEC9A7kYzW7vQxhYZ5zbKKxSQ_uySlK0XPKB2e8ecmReo7SfN-ZclkA52Nb5olkqy1lBFWsDD0oophF74?purpose=inline)
+
+[This bizarre roguelike has a new take on the Vampire Survivors formula: letting you build your own custom weapons out of brains, eyeballs, and chimpanzee spines | PC Gamer](https://images.openai.com/static-rsc-4/gV7KYDpEagASX4svTEOj3oau402bICiwLVEHlZq9_NAjMsK5Z3F_1WvhdUbpwOC_FOWQR8bXoU65P34FqRa9d4yqPsvQ6p1NxxiGmN9MyCsfXPdhuLD4ZsuwTPyhVgOllPKPpsKbt4_04gmWWumETxGhbSh-LsfPK0ck9A6ykGQ?purpose=inline)
+
+14
+
+| Weapon        | विशेषता                   | Evolution           |
+| ------------- | ------------------------- | ------------------- |
+| Fireball      | Explosive damage          | Inferno Storm       |
+| Lightning     | Chain damage              | Thunder God         |
+| Ice Nova      | Enemy slow                | Absolute Zero       |
+| Magic Orb     | Rotating projectiles      | Arcane Singularity  |
+| Arrow Storm   | Multi-directional attacks | Eternal Barrage     |
+| Plasma Cannon | Piercing projectile       | Quantum Destroyer   |
+| Shadow Blade  | Homing blades             | Phantom Reaper      |
+| Poison Cloud  | Damage over time          | Toxic Apocalypse    |
+| Auto Turret   | Automated firing          | War Machine         |
+| Holy Cross    | Area damage               | Divine Judgment     |
+| Void Orb      | Enemy attraction          | Black Hole          |
+| Meteor Strike | Massive impact            | Celestial Cataclysm |
+
+### **Weapon Evolution Example**
+
+## **Fireball → Inferno Storm**
+
+["Fireball" Art Print for Sale by Pixelblaster | Redbubble](https://images.openai.com/static-rsc-4/yUoQ3RpUh_b3NQ8P5feqS958GvzwAQv5sa1SaNlpeFeAmEvbn0RT7EV6I1y_Mxaxx63_WoGmmnxOuMrdY6_BlqYpYKlrQBUVRri8Jv0jKEzOXzbCtE4sowTAo5LCnQ8SrPDxv-cX7l8W-Oc189xcfn6tWKGMGw3YZkk2tePSNKc?purpose=inline)
+
+**Fireball Lv.8**
+
+[16-bit anime-style magical book of spells Pixel Art | pxlart](https://images.openai.com/static-rsc-4/JphRyFjU_TOnTC37M0wTHfrUxnx9OcjjQyHxBF1d2A65KFfENFvGBf-jCu7nfHKn2-xe3WAWUg_rkmUKmz-Mh8BOci7uW-UPdhjtIqJiSKZj8bci61yiTGB85d8Rd5DhAA-AB13ihLx3Cm137Ob3HRQZ0rFLLsbev-E1iPn8wwI?purpose=inline)
+
+**Flame Tome**
+
+[The Last Faith bleeds atmosphere, style, and issues that are hard to overlook. – Kashell Triumph’s Game Reviews](https://images.openai.com/static-rsc-4/DXMR2S42C9bLG9k-m-4z-azFwNNck6m3H259lEzLwax3iK9ek-KZXky2fwQdFp0ENjDa_EhE-sLXLaxKDWw0oRzSsUhk_f4H2Uu_tNOet1qLbLeyr6Qv7IZlizELP3tWOyL74BQ6mwTKNB9Z6smf0jVwDvyCgO3ck6a_4t12zx0?purpose=inline)
+
+[kashelltriumph.com](https://kashelltriumph.com/the-last-faith/?utm_source=chatgpt.com)
+
+**INFERNO STORM**
+
+Evolved Weapon
+
+Multi-target damage + Burning Area + Explosion
+
+Evolution को नियम:
+
+1. Base Weapon निश्चित Level सम्म Upgrade हुनुपर्छ।
+2. आवश्यक Passive Item Unlock भएको हुनुपर्छ।
+3. Evolution Chest वा विशेष Boss Reward प्राप्त हुनुपर्छ।
+4. Evolved Weapon ले नयाँ Attack Pattern र Visual Effect प्राप्त गर्छ।
+
+यसरी खेलाडीले Weapon Synergy पत्ता लगाउने र फरक Builds बनाउने अवसर पाउँछ।
+
+# **6. Upgrade & Passive Skill System**
+
+Weapon मात्र होइन, Passive Upgrades पनि अत्यन्त महत्वपूर्ण हुन्छन्।
+
+| Upgrade      | Effect                   |
+| ------------ | ------------------------ |
+| Power        | Damage बढाउने            |
+| Swift        | Attack Speed बढाउने      |
+| Vitality     | Maximum HP बढाउने        |
+| Armor        | Damage Reduction         |
+| Magnet       | XP Pickup Range          |
+| Luck         | Better Upgrade Selection |
+| Haste        | Cooldown Reduction       |
+| Greed        | Coins Bonus              |
+| Regeneration | HP Recovery              |
+| Critical     | Critical Damage Chance   |
+| Area         | Weapon Range बढाउने      |
+| Movement     | Movement Speed बढाउने    |
+
+### **Level-Up Selection UI**
+
+हरेक Level Up हुँदा Game Pause भएर तीनवटा वा चारवटा Upgrade विकल्प देखिनुपर्छ।
+
+[Vampire Survivors Weapon Evolutions Guide – GameSkinny](https://images.openai.com/static-rsc-4/NfX7dP3kZBjVgxpUZqYWgTWXH6d-dlFlP4pKJwUJG3CCWgKAxIBqkZCMTGX7K6v4hnsRxERyb1CCSIuPJrBc-j3rQ4ztlv_dNpgaTeADZRLEGIRYGgwFB4RFiZk27V5BBtdoqfH0LrD8DwuXhSiRT-cQLlDIzaghgLIAcJobgN8?purpose=inline)
+
+[gameskinny.com](https://www.gameskinny.com/62bzc/vampire-survivors-evolution-guide?utm_source=chatgpt.com)
+
+उदाहरण:
+
+- Upgrade Fireball
+- Increase Maximum HP
+- Unlock Lightning
+
+यसले खेलाडीलाई प्रत्येक Run मा रणनीतिक निर्णय गर्न बाध्य बनाउँछ।
+
+# **7. Enemy & Boss Architecture**
+
+कम्तीमा २५ प्रकारका Enemy र १० प्रकारका Boss राख्ने लक्ष्य राखौँ।
+
+| Enemy Class | भूमिका               |
+| ----------- | -------------------- |
+| Swarm       | ठूलो संख्यामा आक्रमण |
+| Chaser      | खेलाडीलाई पछ्याउने   |
+| Tank        | धेरै HP भएको         |
+| Ranged      | टाढाबाट आक्रमण       |
+| Exploder    | नजिक आएर विस्फोट     |
+| Summoner    | अरू Enemy बोलाउने    |
+| Elite       | विशेष क्षमता भएको    |
+
+Boss मा अलग-अलग Attack Phases हुनुपर्छ।
+
+उदाहरणका लागि:
+
+**Infernal Titan**
+
+- Phase 1: Ground Slam
+- Phase 2: Fire Ring
+- Phase 3: Meteor Rain
+- Phase 4: Enrage Mode
+
+Boss Fight केवल धेरै HP भएको Enemy हुनुहुँदैन। Pattern पढेर बच्नुपर्ने Mechanics हुनुपर्छ।
+
+# **8. Professional UI/UX Design**
+
+गेमको Interface आधुनिक, स्पष्ट र कम अवरोध गर्ने खालको हुनुपर्छ।
+
+[Dark Fantasy UI - Game Main Menu :: Behance](https://images.openai.com/static-rsc-4/dD7GuSkisO-QZbcR-ar6AOwPnIR5oTqBLXNdhtpDvo3AvNomxyposegx8ckOUhBgUx4goPyq96GR0JPPQVuBfMlLJr7iK9nNTk9QSY-ptwfSV0Fwl3fD2h1H_ktrr6EnNOmuPhzumNu8Bbx1AXsvse684vWfyzoFXhWRfgIQY_A?purpose=inline)
+
+[Survival Sprint on Steam](https://images.openai.com/static-rsc-4/qvr6Vu--b_LViZ2Fcl1HbGPzGHZ7IfiKmiD4eEQ8E1kjghmM9oOakCUJIk1IHcsKBD_vsFu9n7uWZGbZfR9duAnQ_oo-JQnIWK3mpvQaRx_hp51-p5TnvpomsevVay0fU7rKoJt0_BeXe-z3Cnc_k9VrkYu4Jo9llREI_6ZTJ8s?purpose=inline)
+
+[Golden Swirl on Steam](https://images.openai.com/static-rsc-4/200J724SLVO93j2NLi7SmnHlcZ7kRsW3kZDr4M8O0RcxKDYXUZO4cfl8v-TGWRfm2gwOi7g04-TOVTyIr77TluN7xKiwREwl19FNB7UtbAjsHzGhODk-kfKV7Mj617O228g4Xq3aqk5W-Nt5itvPJIDqeLNMQRUefM45jVO1ge8?purpose=inline)
+
+15
+
+मुख्य Screens:
+
+| Screen              | Function                   |
+| ------------------- | -------------------------- |
+| Splash Screen       | Game Branding              |
+| Main Menu           | Play, Settings, Collection |
+| Character Selection | Hero Selection             |
+| World Map           | Level Selection            |
+| Game HUD            | Health, XP, Weapons, Timer |
+| Upgrade Screen      | Level-Up Choices           |
+| Pause Menu          | Resume, Settings, Quit     |
+| Game Over           | Run Summary                |
+| Victory Screen      | Rewards                    |
+| Collection          | Unlocked Items             |
+| Skill Tree          | Permanent Progression      |
+| Bestiary            | Enemy Information          |
+| Settings            | Graphics, Audio, Controls  |
+
+### **Main HUD मा देखाउनुपर्ने कुरा**
+
+- Health Bar
+- XP Progress Bar
+- Player Level
+- Mission Timer
+- Kill Counter
+- Weapon Slots
+- Passive Item Slots
+- Boss Health Bar
+- Mini-map (वैकल्पिक)
+- Pause Button
+
+गेम खेलिरहँदा UI ले Screen को धेरै ठाउँ ओगट्नु हुँदैन। विशेष गरी मोबाइलमा HUD Responsive हुनुपर्छ।
+
+# **9. Long-Term Progression System**
+
+यो गेम लामो समय खेल्न मिल्ने बनाउन Permanent Progression चाहिन्छ।
+
+हामी दुई किसिमको Progression राख्नेछौँ।
+
+**A. Run-based Progression**
+
+प्रत्येक Run मा:
+
+- XP Level
+- Weapon Upgrade
+- Passive Upgrade
+- Weapon Evolution
+- Temporary Buffs
+
+Run समाप्त भएपछि यी Temporary Upgrades Reset हुन्छन्।
+
+**B. Permanent Progression**
+
+गेमको सम्पूर्ण Account वा Local Profile मा:
+
+- Character Unlocks
+- Permanent Skill Tree
+- Weapon Collection
+- New Arenas
+- Difficulty Unlocks
+- Achievements
+- Best Records
+- Cosmetics
+- Meta Currency
+
+[Hellforged: Blending Bullet-Heaven With Extraction Risk – Dev & Play Media](https://images.openai.com/static-rsc-4/5r3X0iLpLTPvNKow-PvNAz8WkU_Lf3pgzqswQYdtC9l06PRdJY2NvL-3PF6pHeuOwDbqQPSnZSQm0lmNMmhIY1f28CVqm_eUilTl96r_kNzJM5eLs3kGE_DywBV6HDclrpCmyXS3hSNNnmXs_VvqAzLzUgIR8Ue2TPlO4U0PjzA?purpose=inline)
+
+[devplaymedia.com](https://devplaymedia.com/2026/05/14/hellforged-blending-bullet-heaven-with-extraction-risk/?utm_source=chatgpt.com)
+
+### **Progression को प्रस्तावित लक्ष्य**
+
+| Content             | Target |
+| ------------------- | ------ |
+| Playable Characters | 8      |
+| Base Weapons        | 12     |
+| Evolved Weapons     | 12+    |
+| Passive Items       | 12     |
+| Enemy Types         | 25+    |
+| Boss Types          | 10+    |
+| Main Levels         | 5      |
+| Game Modes          | 6      |
+| Achievements        | 50     |
+| Permanent Upgrades  | 40+    |
+
+यी Launch Content का विकास लक्ष्य हुन्, तयार भएको Content होइनन्। पछि DLC वा Free Content Updates मार्फत विस्तार गर्न सकिन्छ।
+
+# **10. Technology Stack — कुन Engine प्रयोग गर्ने?**
+
+मेरो प्राथमिक सिफारिस **Godot 4.x** हो।
+
+[Discord](https://images.openai.com/static-rsc-4/PXCETibkju3-bGY86Ceo_LltIVwY38y3XGyl1NM48JdN5KfEd1QlWmpqRxsSBEChyGSwlrnIP_zSWSsi9jjmW7LPtUu9Dauc6W-v697dBddy4o5h3rvKJMacp_0RcUGqPlJGe_HEXkmXS5EJB6UzFr4hmM1cnTg745yPXWgAJxc?purpose=inline)
+
+**Godot Engine**
+
+Recommended
+
+Open-source, lightweight, 2D-focused, offline development friendly
+
+[Official Website](https://godotengine.org/?utm_source=chatgpt.com) · [Documentation](https://docs.godotengine.org/?utm_source=chatgpt.com)
+
+किन Godot?
+
+- 2D गेमका लागि उत्कृष्ट Toolset।
+- GDScript छिटो Development गर्न उपयोगी।
+- C# प्रयोग गरेर Heavy Systems विकास गर्न सकिने।
+- Native Desktop Export।
+- Android Export Support।
+- कुनै अनिवार्य Cloud Runtime छैन।
+- Source Code र Project स्थानीय रूपमा राख्न सकिने।
+
+### **Recommended Development Stack**
+
+| काम                 | Technology                       |
+| ------------------- | -------------------------------- |
+| Game Engine         | Godot 4.x                        |
+| Primary Language    | GDScript                         |
+| Performance Modules | C# / GDExtension आवश्यकता अनुसार |
+| 2D Graphics         | Godot 2D Renderer                |
+| Animation           | AnimationPlayer / SpriteFrames   |
+| UI                  | Godot Control Nodes              |
+| Audio               | Godot Audio System               |
+| Local Database      | SQLite वा JSON                   |
+| Save System         | Versioned JSON + Backup          |
+| Version Control     | Git                              |
+| Repository          | GitHub                           |
+| Automated Tests     | GUT / GdUnit4                    |
+| Art Creation        | Krita / LibreSprite              |
+| Sound Editing       | Audacity                         |
+
+महत्वपूर्ण: पहिलो संस्करणमा अत्यधिक Technology थपेर Development जटिल नबनाउने। सुरुमा Godot + GDScript + Git पर्याप्त हुन्छ। Performance Bottleneck भेटिएपछि मात्र C# वा Native Extension प्रयोग गर्ने।
+
+# **11. Game Architecture — Professional Software Structure**
+
+हामीले गेमलाई एउटै ठूलो Script मा बनाउनु हुँदैन। Modular, Component-based र Event-driven Architecture बनाउनुपर्छ।
+
+[Games Get Developed Engine -](https://images.openai.com/static-rsc-4/v-QKk4CL-_QllaqF_Ez9M56GWrXW46CW2PxX8Q-B1esfwI1wvAnqWIGOF50NvX_rZCQ-hT_yEDSXPgnHjtXqcTDbZC87ptqAwzSTJuKYHoD827IYPO3Ciw3yrY5HZyDM2lvjdjUb1TxAuyJr4K0x3fNYcBmZuNzIfVygxMP0eZ4?purpose=inline)
+
+[izzyconner.github.io](https://izzyconner.github.io/2022/01/24/gameengine.html?utm_source=chatgpt.com)
+
+### **Core Architecture**
+
+\#chatgpt-mermaid-\_r_pi\_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_pi\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_pi\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_pi\_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-\_r_pi\_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_pi\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_pi\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_pi\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_pi\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_pi\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_pi\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_pi\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_pi\_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_pi\_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-\_r_pi\_ p{margin:0;}#chatgpt-mermaid-\_r_pi\_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_pi\_ .cluster-label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_pi\_ .cluster-label span{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_pi\_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-\_r_pi\_ .label text,#chatgpt-mermaid-\_r_pi\_ span{fill:rgb(13, 13, 13);color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_pi\_ .node rect,#chatgpt-mermaid-\_r_pi\_ .node circle,#chatgpt-mermaid-\_r_pi\_ .node ellipse,#chatgpt-mermaid-\_r_pi\_ .node polygon,#chatgpt-mermaid-\_r_pi\_ .node path{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-\_r_pi\_ .rough-node .label text,#chatgpt-mermaid-\_r_pi\_ .node .label text,#chatgpt-mermaid-\_r_pi\_ .image-shape .label,#chatgpt-mermaid-\_r_pi\_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-\_r_pi\_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-\_r_pi\_ .rough-node .label,#chatgpt-mermaid-\_r_pi\_ .node .label,#chatgpt-mermaid-\_r_pi\_ .image-shape .label,#chatgpt-mermaid-\_r_pi\_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-\_r_pi\_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-\_r_pi\_ .root .anchor path{fill:rgb(143, 143, 143)!important;stroke-width:0;stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_pi\_ .arrowheadPath{fill:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_pi\_ .edgePath .path{stroke:rgb(143, 143, 143);stroke-width:1px;}#chatgpt-mermaid-\_r_pi\_ .flowchart-link{stroke:rgb(143, 143, 143);fill:none;}#chatgpt-mermaid-\_r_pi\_ .edgeLabel{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-\_r_pi\_ .edgeLabel p{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_pi\_ .edgeLabel rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_pi\_ .labelBkg{background-color:rgba(252, 252, 252, 0.5);}#chatgpt-mermaid-\_r_pi\_ .cluster rect{fill:rgb(243, 243, 243);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_pi\_ .cluster text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_pi\_ .cluster span{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_pi\_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(243, 243, 243);border:1px solid rgba(0, 0, 0, 0.1);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-\_r_pi\_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_pi\_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-\_r_pi\_ .icon-shape,#chatgpt-mermaid-\_r_pi\_ .image-shape{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-\_r_pi\_ .icon-shape p,#chatgpt-mermaid-\_r_pi\_ .image-shape p{background-color:rgb(252, 252, 252);padding:2px;}#chatgpt-mermaid-\_r_pi\_ .icon-shape .label rect,#chatgpt-mermaid-\_r_pi\_ .image-shape .label rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_pi\_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-\_r_pi\_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-\_r_pi\_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-\_r_pi\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_pi\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_pi\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_pi\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_pi\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_pi\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_pi\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_pi\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_pi\_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-\_r_pi\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_pi\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_pi\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_pi\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_pi\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_pi\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_pi\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_pi\_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(0, 79, 153);}#chatgpt-mermaid-\_r_pi\_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(0, 79, 153);}#chatgpt-mermaid-\_r_pi\_ .node tspan[font-weight="normal"],#chatgpt-mermaid-\_r_pi\_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-\_r_pi\_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-width:1px;}#chatgpt-mermaid-\_r_pi\_ .node rect,#chatgpt-mermaid-\_r_pi\_ .node circle,#chatgpt-mermaid-\_r_pi\_ .node ellipse,#chatgpt-mermaid-\_r_pi\_ .node polygon,#chatgpt-mermaid-\_r_pi\_ .node path{fill:rgb(229, 243, 255);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_pi\_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-\_r_pi\_ .mermaid-decision .label-container{fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-dasharray:2,2;}#chatgpt-mermaid-\_r_pi\_ .edgePaths .flowchart-link{stroke:rgb(143, 143, 143);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-\_r_pi\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_pi\_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Game BootstrapCore SystemsGame State ManagerEvent BusSave ManagerAudio ManagerGameplay LayerPlayer ControllerEnemy ManagerWeapon ManagerXP & Loot ManagerSpawn DirectorSpatial GridObject PoolProjectile SystemWeapon EvolutionLevel & Boss SystemUpgrade SystemUI LayerProgression LayerPlatform ServicesLocal ProfileAchievementsFuture Online Adapter
+
+### **Folder Structure**
+
+यसरी व्यवस्थित Project Structure बनाउने:
+
+```
+EQUATION_LAST_SURVIVOR/
+│
+├── project.godot
+├── README.md
+├── CHANGELOG.md
+├── LICENSE
+│
+├── assets/
+│   ├── characters/
+│   ├── enemies/
+│   ├── bosses/
+│   ├── weapons/
+│   ├── projectiles/
+│   ├── environments/
+│   ├── effects/
+│   ├── ui/
+│   ├── audio/
+│   └── fonts/
+│
+├── scenes/
+│   ├── boot/
+│   ├── menus/
+│   ├── gameplay/
+│   ├── characters/
+│   ├── enemies/
+│   ├── bosses/
+│   ├── weapons/
+│   ├── levels/
+│   └── ui/
+│
+├── scripts/
+│   ├── core/
+│   ├── managers/
+│   ├── player/
+│   ├── enemies/
+│   ├── weapons/
+│   ├── projectiles/
+│   ├── progression/
+│   ├── combat/
+│   ├── spawning/
+│   ├── inventory/
+│   ├── save/
+│   └── utilities/
+│
+├── data/
+│   ├── characters/
+│   ├── weapons/
+│   ├── enemies/
+│   ├── bosses/
+│   ├── upgrades/
+│   ├── levels/
+│   └── balance/
+│
+├── resources/
+│   ├── animations/
+│   ├── materials/
+│   └── themes/
+│
+├── addons/
+├── tests/
+│   ├── unit/
+│   ├── integration/
+│   └── performance/
+│
+├── docs/
+│   ├── GDD.md
+│   ├── ARCHITECTURE.md
+│   ├── PERFORMANCE.md
+│   └── SAVE_SYSTEM.md
+│
+└── export_presets.cfg
+```
+
+प्रत्येक Weapon, Enemy, Boss, Level र Upgrade लाई Data-driven बनाउने। नयाँ Enemy थप्नुपर्दा पुरानो Combat System नै परिवर्तन गर्नुपर्ने अवस्था आउनु हुँदैन।
+
+# **12. Performance Engineering — गेमलाई स्मूथ बनाउने मुख्य भाग**
+
+तपाईंले उल्लेख गर्नुभएको हजारौँ Enemy र Particles नै यस गेमको सबैभन्दा चुनौतीपूर्ण Engineering पक्ष हो।
+
+हामी पाँचवटा मुख्य Optimization System लागू गर्छौँ।
+
+## **A. Object Pooling**
+
+हरेक Bullet वा Enemy Spawn हुँदा नयाँ Object बनाउने र Destroy गर्ने तरिका महँगो हुन सक्छ।
+
+त्यसको सट्टा Object Pooling प्रयोग गर्ने।
+
+\#chatgpt-mermaid-\_r_q5\_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_q5\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_q5\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_q5\_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-\_r_q5\_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_q5\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_q5\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_q5\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_q5\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_q5\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_q5\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_q5\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_q5\_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_q5\_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-\_r_q5\_ p{margin:0;}#chatgpt-mermaid-\_r_q5\_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_q5\_ .cluster-label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_q5\_ .cluster-label span{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_q5\_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-\_r_q5\_ .label text,#chatgpt-mermaid-\_r_q5\_ span{fill:rgb(13, 13, 13);color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_q5\_ .node rect,#chatgpt-mermaid-\_r_q5\_ .node circle,#chatgpt-mermaid-\_r_q5\_ .node ellipse,#chatgpt-mermaid-\_r_q5\_ .node polygon,#chatgpt-mermaid-\_r_q5\_ .node path{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-\_r_q5\_ .rough-node .label text,#chatgpt-mermaid-\_r_q5\_ .node .label text,#chatgpt-mermaid-\_r_q5\_ .image-shape .label,#chatgpt-mermaid-\_r_q5\_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-\_r_q5\_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-\_r_q5\_ .rough-node .label,#chatgpt-mermaid-\_r_q5\_ .node .label,#chatgpt-mermaid-\_r_q5\_ .image-shape .label,#chatgpt-mermaid-\_r_q5\_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-\_r_q5\_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-\_r_q5\_ .root .anchor path{fill:rgb(143, 143, 143)!important;stroke-width:0;stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_q5\_ .arrowheadPath{fill:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_q5\_ .edgePath .path{stroke:rgb(143, 143, 143);stroke-width:1px;}#chatgpt-mermaid-\_r_q5\_ .flowchart-link{stroke:rgb(143, 143, 143);fill:none;}#chatgpt-mermaid-\_r_q5\_ .edgeLabel{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-\_r_q5\_ .edgeLabel p{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_q5\_ .edgeLabel rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_q5\_ .labelBkg{background-color:rgba(252, 252, 252, 0.5);}#chatgpt-mermaid-\_r_q5\_ .cluster rect{fill:rgb(243, 243, 243);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_q5\_ .cluster text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_q5\_ .cluster span{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_q5\_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(243, 243, 243);border:1px solid rgba(0, 0, 0, 0.1);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-\_r_q5\_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_q5\_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-\_r_q5\_ .icon-shape,#chatgpt-mermaid-\_r_q5\_ .image-shape{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-\_r_q5\_ .icon-shape p,#chatgpt-mermaid-\_r_q5\_ .image-shape p{background-color:rgb(252, 252, 252);padding:2px;}#chatgpt-mermaid-\_r_q5\_ .icon-shape .label rect,#chatgpt-mermaid-\_r_q5\_ .image-shape .label rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_q5\_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-\_r_q5\_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-\_r_q5\_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-\_r_q5\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_q5\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_q5\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_q5\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_q5\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_q5\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_q5\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_q5\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_q5\_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-\_r_q5\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_q5\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_q5\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_q5\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_q5\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_q5\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_q5\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_q5\_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(0, 79, 153);}#chatgpt-mermaid-\_r_q5\_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(0, 79, 153);}#chatgpt-mermaid-\_r_q5\_ .node tspan[font-weight="normal"],#chatgpt-mermaid-\_r_q5\_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-\_r_q5\_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-width:1px;}#chatgpt-mermaid-\_r_q5\_ .node rect,#chatgpt-mermaid-\_r_q5\_ .node circle,#chatgpt-mermaid-\_r_q5\_ .node ellipse,#chatgpt-mermaid-\_r_q5\_ .node polygon,#chatgpt-mermaid-\_r_q5\_ .node path{fill:rgb(229, 243, 255);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_q5\_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-\_r_q5\_ .mermaid-decision .label-container{fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-dasharray:2,2;}#chatgpt-mermaid-\_r_q5\_ .edgePaths .flowchart-link{stroke:rgb(143, 143, 143);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-\_r_q5\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_q5\_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Object RequestedAvailable in Pool?Reuse Existing ObjectCreate ObjectActivate & ResetGameplayDeactivateReturn to PoolYesNo
+
+उदाहरण:
+
+- Bullet Pool
+- Enemy Pool
+- Damage Number Pool
+- Explosion Pool
+- XP Gem Pool
+- Particle Pool
+
+यसले बारम्बार Object Allocation र Garbage Collection को दबाब घटाउँछ।
+
+## **B. Spatial Hashing / Spatial Grid**
+
+हजारौँ Enemy हुँदा प्रत्येक Enemy ले हरेक Frame मा Player लगायत सबै Enemy सँग Collision जाँच गर्नु हुँदैन।
+
+Arena लाई साना Grid Cells मा विभाजन गर्ने।
+
+[How to Query Spatial Hash Maps for XPBD Self Collisions | Carmen's Graphics Blog](https://images.openai.com/static-rsc-4/vu8zWfBjcnR3vBysjWb27Bv4EteQD0z_KVJqHY6JvzvJQzshKpgpr6Sg0wJ1xBHCDZf6L9vWCBHcJR5ZzkiZKgVBCUdy6e1wp4oaTNd0W5ZUDc0q63FgTYn3rV6kTjbJPT4RZpRXoZCfyMFsDD6G1j_Dkk4ESeNe3Tjg95EuJeU?purpose=inline)
+
+[carmencincotti.com](https://carmencincotti.com/2022-11-07/spatial-hash-maps-part-two/?utm_source=chatgpt.com)
+
+उदाहरण:
+
+- Player नजिकका Grid Cells मात्र Search गर्ने।
+- Bullet नजिकका Candidate Enemies मात्र Check गर्ने।
+- Unrelated Enemy बीचको Collision जाँच नगर्ने।
+- Grid Update आवश्यकतानुसार मात्र गर्ने।
+
+यसले अनावश्यक Collision Checks घटाउँछ।
+
+## **C. Enemy AI Optimization**
+
+Enemy हरूलाई प्रत्येक Frame मा Full AI Logic चलाउनु आवश्यक छैन।
+
+- Movement: नियमित Update।
+- Target Search: प्रत्येक केही Frame मा।
+- Pathfinding: आवश्यक पर्दा मात्र।
+- Off-screen Enemy: कम Update Frequency।
+- Distant Enemy: Simplified Logic।
+
+## **D. Rendering Optimization**
+
+- Sprite Atlases।
+- Texture Reuse।
+- Particle Limits।
+- Reduced Overdraw।
+- Camera Culling।
+- LOD-जस्तो Effect Simplification।
+- कम दृश्यात्मक महत्त्व भएका Effect घटाउने।
+
+## **E. Adaptive Performance**
+
+Device कमजोर हुँदा:
+
+- Particles स्वतः घटाउने।
+- Screen Shake सीमित गर्ने।
+- Visual Effects कम गर्ने।
+- Shadow Quality घटाउने।
+- Enemy Simulation Frequency घटाउने।
+
+गेमको Difficulty र Spawn Logic भने FPS घटेको कारणले अनपेक्षित रूपमा बिग्रनु हुँदैन।
+
+### **Performance Targets**
+
+यी हाम्रो Engineering Targets हुन्, वास्तविक Benchmark होइनन्।
+
+| Metric                 | Target               |
+| ---------------------- | -------------------- |
+| Standard Gameplay      | 60 FPS               |
+| Frame Budget           | 16.67 ms             |
+| Active Enemies         | 500–1,000            |
+| Stress Test            | 2,000+               |
+| Projectile Stress Test | 3,000+               |
+| Loading Time           | 3–5 sec लक्ष्य       |
+| Memory                 | Device अनुसार Budget |
+| Background Save        | Non-blocking         |
+
+हजारौँ Enemy चलाउने लक्ष्य भए पनि सबै Enemy लाई समान रूपमा Full Physics र AI चलाउनु हुँदैन। आवश्यकता अनुसार Custom Movement, Spatial Grid र Simulation LOD प्रयोग गर्नुपर्छ।
+
+# **13. Fully Offline Save System**
+
+गेमको सम्पूर्ण Core Functionality Internet बिना चल्नुपर्छ।
+
+**Offline मा चल्नुपर्ने:**
+
+- Game Launch
+- Character Selection
+- सबै Unlocked Levels
+- Gameplay
+- Boss Battles
+- Weapon Evolution
+- Permanent Upgrades
+- Achievements
+- Local Leaderboard
+- Save & Resume
+- Audio Settings
+- Graphics Settings
+
+### **Save Architecture**
+
+\#chatgpt-mermaid-\_r_qj\_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_qj\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_qj\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_qj\_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-\_r_qj\_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_qj\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_qj\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_qj\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_qj\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_qj\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_qj\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_qj\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_qj\_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_qj\_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-\_r_qj\_ p{margin:0;}#chatgpt-mermaid-\_r_qj\_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_qj\_ .cluster-label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_qj\_ .cluster-label span{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_qj\_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-\_r_qj\_ .label text,#chatgpt-mermaid-\_r_qj\_ span{fill:rgb(13, 13, 13);color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_qj\_ .node rect,#chatgpt-mermaid-\_r_qj\_ .node circle,#chatgpt-mermaid-\_r_qj\_ .node ellipse,#chatgpt-mermaid-\_r_qj\_ .node polygon,#chatgpt-mermaid-\_r_qj\_ .node path{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-\_r_qj\_ .rough-node .label text,#chatgpt-mermaid-\_r_qj\_ .node .label text,#chatgpt-mermaid-\_r_qj\_ .image-shape .label,#chatgpt-mermaid-\_r_qj\_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-\_r_qj\_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-\_r_qj\_ .rough-node .label,#chatgpt-mermaid-\_r_qj\_ .node .label,#chatgpt-mermaid-\_r_qj\_ .image-shape .label,#chatgpt-mermaid-\_r_qj\_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-\_r_qj\_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-\_r_qj\_ .root .anchor path{fill:rgb(143, 143, 143)!important;stroke-width:0;stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_qj\_ .arrowheadPath{fill:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_qj\_ .edgePath .path{stroke:rgb(143, 143, 143);stroke-width:1px;}#chatgpt-mermaid-\_r_qj\_ .flowchart-link{stroke:rgb(143, 143, 143);fill:none;}#chatgpt-mermaid-\_r_qj\_ .edgeLabel{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-\_r_qj\_ .edgeLabel p{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_qj\_ .edgeLabel rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_qj\_ .labelBkg{background-color:rgba(252, 252, 252, 0.5);}#chatgpt-mermaid-\_r_qj\_ .cluster rect{fill:rgb(243, 243, 243);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_qj\_ .cluster text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_qj\_ .cluster span{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_qj\_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(243, 243, 243);border:1px solid rgba(0, 0, 0, 0.1);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-\_r_qj\_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_qj\_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-\_r_qj\_ .icon-shape,#chatgpt-mermaid-\_r_qj\_ .image-shape{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-\_r_qj\_ .icon-shape p,#chatgpt-mermaid-\_r_qj\_ .image-shape p{background-color:rgb(252, 252, 252);padding:2px;}#chatgpt-mermaid-\_r_qj\_ .icon-shape .label rect,#chatgpt-mermaid-\_r_qj\_ .image-shape .label rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_qj\_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-\_r_qj\_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-\_r_qj\_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-\_r_qj\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_qj\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_qj\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_qj\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_qj\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_qj\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_qj\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_qj\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_qj\_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-\_r_qj\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_qj\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_qj\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_qj\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_qj\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_qj\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_qj\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_qj\_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(0, 79, 153);}#chatgpt-mermaid-\_r_qj\_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(0, 79, 153);}#chatgpt-mermaid-\_r_qj\_ .node tspan[font-weight="normal"],#chatgpt-mermaid-\_r_qj\_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-\_r_qj\_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-width:1px;}#chatgpt-mermaid-\_r_qj\_ .node rect,#chatgpt-mermaid-\_r_qj\_ .node circle,#chatgpt-mermaid-\_r_qj\_ .node ellipse,#chatgpt-mermaid-\_r_qj\_ .node polygon,#chatgpt-mermaid-\_r_qj\_ .node path{fill:rgb(229, 243, 255);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_qj\_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-\_r_qj\_ .mermaid-decision .label-container{fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-dasharray:2,2;}#chatgpt-mermaid-\_r_qj\_ .edgePaths .flowchart-link{stroke:rgb(143, 143, 143);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-\_r_qj\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_qj\_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Gameplay / ProgressionSave ManagerSerialize Player ProfileValidate DataWrite Temporary SaveAtomic ReplaceLocal StorageBackup SaveGame LaunchLoad SaveValidate Version & IntegrityRestore Player Progress
+
+उदाहरण Save Data:
+
+```
+{
+  "save_version": 1,
+  "profile": {
+    "player_id": "local_player_001",
+    "total_coins": 2500,
+    "selected_character": "ranger",
+    "unlocked_characters": ["ranger"],
+    "unlocked_levels": [1],
+    "permanent_upgrades": {},
+    "achievements": [],
+    "best_records": {},
+    "settings": {
+      "music": 0.7,
+      "sfx": 0.8,
+      "fullscreen": true
+    }
+  }
+}
+```
+
+Save System मा थप्नुपर्ने कुरा:
+
+- Automatic Save।
+- Save Version Migration।
+- Backup Rotation।
+- Corrupted Save Recovery।
+- Safe Writes।
+- Run Resume Data।
+- Multiple Local Profiles (वैकल्पिक)।
+
+गेमको Progress केवल Cache वा Temporary File मा निर्भर हुनुहुँदैन।
+
+# **14. अहिले Offline, पछि Online Architecture**
+
+यो निकै महत्वपूर्ण Design Decision हो।
+
+अहिले Online Feature बनाउनु आवश्यक छैन। तर अहिले नै Game Logic र Platform Services छुट्याउनुपर्छ।
+
+\#chatgpt-mermaid-\_r_td\_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_td\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_td\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_td\_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-\_r_td\_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_td\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_td\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_td\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_td\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_td\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_td\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_td\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_td\_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_td\_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-\_r_td\_ p{margin:0;}#chatgpt-mermaid-\_r_td\_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_td\_ .cluster-label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_td\_ .cluster-label span{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_td\_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-\_r_td\_ .label text,#chatgpt-mermaid-\_r_td\_ span{fill:rgb(13, 13, 13);color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_td\_ .node rect,#chatgpt-mermaid-\_r_td\_ .node circle,#chatgpt-mermaid-\_r_td\_ .node ellipse,#chatgpt-mermaid-\_r_td\_ .node polygon,#chatgpt-mermaid-\_r_td\_ .node path{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-\_r_td\_ .rough-node .label text,#chatgpt-mermaid-\_r_td\_ .node .label text,#chatgpt-mermaid-\_r_td\_ .image-shape .label,#chatgpt-mermaid-\_r_td\_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-\_r_td\_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-\_r_td\_ .rough-node .label,#chatgpt-mermaid-\_r_td\_ .node .label,#chatgpt-mermaid-\_r_td\_ .image-shape .label,#chatgpt-mermaid-\_r_td\_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-\_r_td\_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-\_r_td\_ .root .anchor path{fill:rgb(143, 143, 143)!important;stroke-width:0;stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_td\_ .arrowheadPath{fill:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_td\_ .edgePath .path{stroke:rgb(143, 143, 143);stroke-width:1px;}#chatgpt-mermaid-\_r_td\_ .flowchart-link{stroke:rgb(143, 143, 143);fill:none;}#chatgpt-mermaid-\_r_td\_ .edgeLabel{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-\_r_td\_ .edgeLabel p{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_td\_ .edgeLabel rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_td\_ .labelBkg{background-color:rgba(252, 252, 252, 0.5);}#chatgpt-mermaid-\_r_td\_ .cluster rect{fill:rgb(243, 243, 243);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_td\_ .cluster text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_td\_ .cluster span{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_td\_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(243, 243, 243);border:1px solid rgba(0, 0, 0, 0.1);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-\_r_td\_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_td\_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-\_r_td\_ .icon-shape,#chatgpt-mermaid-\_r_td\_ .image-shape{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-\_r_td\_ .icon-shape p,#chatgpt-mermaid-\_r_td\_ .image-shape p{background-color:rgb(252, 252, 252);padding:2px;}#chatgpt-mermaid-\_r_td\_ .icon-shape .label rect,#chatgpt-mermaid-\_r_td\_ .image-shape .label rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_td\_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-\_r_td\_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-\_r_td\_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-\_r_td\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_td\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_td\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_td\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_td\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_td\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_td\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_td\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_td\_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-\_r_td\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_td\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_td\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_td\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_td\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_td\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_td\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_td\_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(0, 79, 153);}#chatgpt-mermaid-\_r_td\_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(0, 79, 153);}#chatgpt-mermaid-\_r_td\_ .node tspan[font-weight="normal"],#chatgpt-mermaid-\_r_td\_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-\_r_td\_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-width:1px;}#chatgpt-mermaid-\_r_td\_ .node rect,#chatgpt-mermaid-\_r_td\_ .node circle,#chatgpt-mermaid-\_r_td\_ .node ellipse,#chatgpt-mermaid-\_r_td\_ .node polygon,#chatgpt-mermaid-\_r_td\_ .node path{fill:rgb(229, 243, 255);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_td\_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-\_r_td\_ .mermaid-decision .label-container{fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-dasharray:2,2;}#chatgpt-mermaid-\_r_td\_ .edgePaths .flowchart-link{stroke:rgb(143, 143, 143);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-\_r_td\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_td\_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Game CoreService InterfacesLocal Profile ServiceLocal Achievement ServiceLocal Leaderboard ServiceOnline AuthenticationCloud SaveOnline LeaderboardsMultiplayer BackendFuture IntegrationFuture IntegrationFuture IntegrationFuture Integration
+
+भविष्यमा थप्न सकिने Online Features:
+
+1. Cloud Save Synchronization।
+2. Global Leaderboards।
+3. Friends Leaderboards।
+4. Daily Challenges।
+5. Multiplayer Co-op।
+6. Seasonal Events।
+7. Cross-device Progression।
+
+तर Multiplayer थप्नुपर्दा Authoritative Server, Anti-cheat र Network Synchronization को छुट्टै Engineering आवश्यक पर्छ। अहिलेको Offline Gameplay लाई त्यस्ता Dependency मा बाँध्नु हुँदैन।
+
+# **15. Development Roadmap — Step-by-Step**
+
+मेरो सुझावमा सबै Content एकैपटक बनाउनुभन्दा क्रमिक रूपमा Production-ready बनाउनुपर्छ।
+
+1. **PHASE 01 — Foundation**
+
+   First milestone
+   - Godot Project Setup
+   - Git Repository
+   - Main Architecture
+   - Input System
+   - Player Movement
+   - Camera Follow
+   - Basic Arena
+
+   **Deliverable:** Character चल्ने र Camera Follow गर्ने Prototype।
+2. **PHASE 02 — Combat Engine**
+   - Auto-Fire System
+   - First 3 Weapons
+   - Enemy AI
+   - Enemy Spawner
+   - Projectile Collision
+   - Damage System
+   - XP Drops
+   - Object Pooling
+
+   **Deliverable:** वास्तविक खेल खेल्न मिल्ने Combat Prototype।
+3. **PHASE 03 — Roguelite Progression**
+   - Level-Up System
+   - Upgrade Selection
+   - Passive Items
+   - Weapon Evolution
+   - Loot System
+   - Run Statistics
+
+   **Deliverable:** पूर्ण Gameplay Loop।
+4. **PHASE 04 — Content Production**
+   - पाँच Levels
+   - ८ Characters
+   - १२ Weapons
+   - २५+ Enemy Types
+   - १०+ Bosses
+   - ६ Game Modes
+
+   **Deliverable:** Content-complete Game।
+5. **PHASE 05 — Progression & UX**
+   - Main Menu
+   - Character Selection
+   - Skill Tree
+   - Achievements
+   - Collection
+   - Settings
+   - Save & Resume
+
+   **Deliverable:** पूर्ण Offline Game Experience।
+6. **PHASE 06 — Optimization**
+   - Spatial Grid
+   - Object Pool Tuning
+   - Memory Profiling
+   - CPU Profiling
+   - GPU Profiling
+   - Stress Testing
+   - Save Recovery Testing
+
+   **Deliverable:** Performance-tested Build।
+7. **PHASE 07 — Release Preparation**
+   - Desktop Export
+   - Android Compatibility Testing
+   - UI Polish
+   - Audio Mixing
+   - Gameplay Balancing
+   - Bug Fixing
+   - Release Documentation
+
+   **Deliverable:** Production Release Candidate।
+
+# **16. Quality Assurance & Testing**
+
+गेम राम्रो देखिनु मात्र पर्याप्त हुँदैन। हरेक System काम गर्नुपर्छ।
+
+| Testing Area | Test                                       |
+| ------------ | ------------------------------------------ |
+| Combat       | सबै Weapon सही चल्छन्?                     |
+| AI           | Enemy सही व्यवहार गर्छन्?                  |
+| Collision    | अनावश्यक Damage त हुँदैन?                  |
+| Progression  | Upgrade सही Apply हुन्छ?                   |
+| Boss         | सबै Phase पूरा हुन्छन्?                    |
+| Save         | Restart गर्दा Progress रहन्छ?              |
+| Resume       | बन्द भएको Run पुनः सुरु हुन्छ?             |
+| Performance  | High Enemy Count मा FPS कस्तो छ?           |
+| UI           | सबै Resolution मा सही देखिन्छ?             |
+| Offline      | Internet हटाउँदा सबै Core Features चल्छन्? |
+| Stability    | लामो Gameplay मा Crash हुन्छ?              |
+
+विशेषगरी ३०–६० मिनेटको Long Session Test र हजारौँ Object भएको Stress Test अनिवार्य गर्नुपर्छ।
+
+# **17. Development Priority — कुन कुरा पहिला बनाउने?**
+
+मेरो विचारमा सबैभन्दा ठूलो गल्ती सुरुमै पाँचवटा Level, आठ Characters र २५ Enemy बनाउन थाल्नु हुनेछ।
+
+पहिले एउटा Level लाई पूर्ण रूपमा खेल्न मिल्ने बनाउनुपर्छ।
+
+**First Playable Build — Version 0.1**
+
+पहिलो लक्ष्य
+
+# **1**
+
+Playable Character
+
+# **3**
+
+Weapons
+
+# **5**
+
+Enemy Types
+
+# **1**
+
+Boss
+
+# **1**
+
+Arena
+
+# **1**
+
+Complete Run
+
+यसको Gameplay, Performance, Save System र User Experience प्रमाणित भएपछि मात्र बाँकी Content विस्तार गर्ने।
+
+### **Proposed Version Milestones**
+
+| Version | मुख्य काम             |
+| ------- | --------------------- |
+| v0.1    | Core Prototype        |
+| v0.2    | Complete Combat       |
+| v0.3    | Weapons & Progression |
+| v0.4    | First Complete Level  |
+| v0.5    | Five-Level Campaign   |
+| v0.6    | Characters & Bosses   |
+| v0.7    | UI, Save & Settings   |
+| v0.8    | Performance & QA      |
+| v1.0    | Full Offline Release  |
+| v2.0    | Online Expansion      |
+
+# **18. Game को Final Product मा के-के हुनुपर्छ?**
+
+# **EQUATION: LAST SURVIVOR**
+
+PRODUCT REQUIREMENTS CHECKLIST
+
+**Project completion tracker**
+
+# **0/27**
+
+**Gameplay**
+
+Smooth player movement
+
+Automatic weapon firing
+
+Enemy wave spawning
+
+Weapon evolution
+
+Level-up selection
+
+Boss battles
+
+Six game modes
+
+**Content**
+
+Five complete worlds
+
+Eight playable characters
+
+Twelve weapons
+
+Twenty-five enemy types
+
+Ten bosses
+
+Permanent skill tree
+
+**Technical**
+
+Object pooling
+
+Spatial grid
+
+Performance monitoring
+
+Offline save system
+
+Save recovery
+
+Pause and resume
+
+**Professional Release**
+
+Complete main menu
+
+Responsive HUD
+
+Sound and music
+
+Graphics settings
+
+Controller support
+
+Desktop export
+
+Android-ready architecture
+
+QA and stress testing
+
+Reset checklist
+
+# **19. मेरो अन्तिम Technical Recommendation**
+
+यो प्रोजेक्टलाई तीनवटा Engineering Principles मा आधारित बनाएर विकास गर्नुपर्छ।
+
+**1. Gameplay First:** सुरुमा गेम वास्तवमै रमाइलो हुनुपर्छ। Graphics र Effects भन्दा Combat Mechanics र Progression महत्वपूर्ण हुन्।
+
+**2. Performance First:** हजारौँ Enemy, Projectiles र Effects को लक्ष्य सुरुदेखि नै ध्यानमा राख्ने। पछि Optimization गर्न खोज्दा सम्पूर्ण Architecture परिवर्तन गर्नुपर्ने अवस्था आउन नदिने।
+
+**3. Offline First, Online Ready:** कुनै पनि मुख्य Gameplay Feature Internet वा Third-party API मा निर्भर हुनुहुँदैन।
+
+मेरो अर्को महत्वपूर्ण सुझाव: Game को Content, Balance, Enemy Stats, Weapon Damage, Spawn Rate र Boss Difficulty लाई बाहिरी Data Files बाट नियन्त्रण गर्न मिल्ने बनाउनुपर्छ। यसले भविष्यमा AI Coding Agents प्रयोग गरेर Game Balance र Content विस्तार गर्न धेरै सजिलो बनाउँछ।
+
+# **20. अब यसलाई निर्माण गर्ने Execution Plan**
+
+म यसलाई एउटा साधारण Demo नभएर वास्तविक Game Production Project को रूपमा अगाडि बढाउन सिफारिस गर्छु।
+
+यसका लागि पहिलो चरणमा निम्न पाँचवटा Documents तयार हुनुपर्छ:
+
+1. `GAME_DESIGN_DOCUMENT.md` — सम्पूर्ण Game Design र Gameplay Rules।
+2. `TECHNICAL_ARCHITECTURE.md` — Engine, Systems र Code Architecture।
+3. `DEVELOPMENT_ROADMAP.md` — Development Phases र Milestones।
+4. `PERFORMANCE_SPECIFICATION.md` — Object Pooling, Spatial Hashing र FPS Targets।
+5. `AI_AGENT_INSTRUCTIONS.md` — AI Coding Agents ले पालना गर्नुपर्ने Development Rules।
+
+**मेरो प्रस्ताव:** पहिले यी पाँचवटा Documents र त्यसपछि Godot मा चल्ने पहिलो Playable Prototype बनाउने। प्रत्येक Phase मा वास्तविक Testing र Acceptance Criteria पूरा भएपछि मात्रै अर्को Phase मा जाने।
+
+यसरी बनाउँदा अन्तिम उत्पादन एउटा सानो Survival Demo नभएर विस्तार गर्न सकिने, पूर्ण Offline, Professional-Grade Bullet Heaven Game बन्ने आधार तयार हुन्छ।

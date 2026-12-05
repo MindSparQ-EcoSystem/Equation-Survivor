@@ -1,0 +1,149 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Cloud-synced profile for a signed-in Equation Survivor player (coins, armors, permanent upgrades, language preference, stats).",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the player." },
+        "displayName": { "type": "string", "description": "Display name shown in profile and co-op rooms." },
+        "email": { "type": "string", "description": "Google account email address." },
+        "photoUrl": { "type": "string", "description": "Optional profile avatar URL." },
+        "totalCoins": { "type": "integer", "description": "Current unspent gold coin balance." },
+        "equippedArmorId": { "type": "string", "description": "Currently equipped armor ID." },
+        "ownedArmorIds": { "type": "array", "items": { "type": "string" }, "description": "Owned armor IDs." },
+        "unlockedCharacterIds": { "type": "array", "items": { "type": "string" }, "description": "Unlocked playable hero IDs." },
+        "unlockedWorldIds": { "type": "array", "items": { "type": "string" }, "description": "Unlocked campaign world IDs." },
+        "permanentUpgradeLevels": { "type": "object", "description": "Map of permanent upgrade ID to level." },
+        "totalKills": { "type": "integer", "description": "Lifetime enemies defeated." },
+        "totalVictories": { "type": "integer", "description": "Lifetime stages/victories cleared." },
+        "voiceLanguage": { "type": "string", "enum": ["BILINGUAL", "NEPALI", "ENGLISH", "HINDI"], "description": "Preferred voice coach and callout language." },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "totalCoins",
+        "equippedArmorId",
+        "ownedArmorIds",
+        "unlockedCharacterIds",
+        "unlockedWorldIds",
+        "permanentUpgradeLevels",
+        "totalKills",
+        "totalVictories",
+        "voiceLanguage",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CoopRoom": {
+      "title": "CoopRoom",
+      "description": "Real-time 2-player co-op expedition room sharing stage seed, live hero positions, scoreboard kills/coins, and shared Stage Big Killer Boss HP.",
+      "type": "object",
+      "properties": {
+        "hostUid": { "type": "string" },
+        "hostName": { "type": "string" },
+        "guestUid": { "type": "string" },
+        "guestName": { "type": "string" },
+        "memberUids": { "type": "array", "items": { "type": "string" } },
+        "status": { "type": "string", "enum": ["WAITING", "PLAYING", "ROUND_CLEAR", "FINISHED"] },
+        "worldId": { "type": "string" },
+        "stageNumber": { "type": "integer" },
+        "stageSeed": { "type": "integer" },
+        "bossName": { "type": "string" },
+        "bossHp": { "type": "number" },
+        "bossMaxHp": { "type": "number" },
+        "bossDefeated": { "type": "boolean" },
+        "hostKills": { "type": "integer" },
+        "guestKills": { "type": "integer" },
+        "hostCoins": { "type": "integer" },
+        "guestCoins": { "type": "integer" },
+        "hostX": { "type": "number" },
+        "hostY": { "type": "number" },
+        "hostHp": { "type": "number" },
+        "hostMaxHp": { "type": "number" },
+        "hostFacingRight": { "type": "boolean" },
+        "hostArmorId": { "type": "string" },
+        "guestX": { "type": "number" },
+        "guestY": { "type": "number" },
+        "guestHp": { "type": "number" },
+        "guestMaxHp": { "type": "number" },
+        "guestFacingRight": { "type": "boolean" },
+        "guestArmorId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "hostUid",
+        "hostName",
+        "memberUids",
+        "status",
+        "worldId",
+        "stageNumber",
+        "stageSeed",
+        "bossName",
+        "bossHp",
+        "bossMaxHp",
+        "bossDefeated",
+        "hostKills",
+        "guestKills",
+        "hostCoins",
+        "guestCoins",
+        "hostX",
+        "hostY",
+        "hostHp",
+        "hostMaxHp",
+        "hostFacingRight",
+        "hostArmorId",
+        "guestX",
+        "guestY",
+        "guestHp",
+        "guestMaxHp",
+        "guestFacingRight",
+        "guestArmorId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CoopVoiceMessage": {
+      "title": "CoopVoiceMessage",
+      "description": "Push-to-talk audio clip or quick tactical voice callout sent between two co-op teammates in a room.",
+      "type": "object",
+      "properties": {
+        "senderUid": { "type": "string" },
+        "senderName": { "type": "string" },
+        "memberUids": { "type": "array", "items": { "type": "string" } },
+        "kind": { "type": "string", "enum": ["AUDIO", "QUICK_CALL"] },
+        "text": { "type": "string" },
+        "audioBase64": { "type": "string" },
+        "sampleRate": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "senderUid",
+        "senderName",
+        "memberUids",
+        "kind",
+        "text",
+        "audioBase64",
+        "sampleRate",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private player profile synced to Google account UID."
+    },
+    "/coop_rooms/{roomId}": {
+      "schema": { "$ref": "#/entities/CoopRoom" },
+      "description": "Active 2-player co-op mission rooms keyed by 6-character room code."
+    },
+    "/coop_rooms/{roomId}/voice_messages/{messageId}": {
+      "schema": { "$ref": "#/entities/CoopVoiceMessage" },
+      "description": "Immutable push-to-talk voice clips and tactical callouts for room members."
+    }
+  }
+}

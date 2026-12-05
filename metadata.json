@@ -1,0 +1,6 @@
+{
+  "name": "Equation Survivor",
+  "description": "Offline-first 2D Bullet Heaven roguelite survival game with 5 worlds, 8 heroes, 12 weapons with evolutions, multi-phase bosses, permanent skill tree, and pooled 60 FPS combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
