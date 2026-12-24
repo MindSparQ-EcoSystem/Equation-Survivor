@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "organization": "MindSparQ-EcoSystem",
+  "repository": "Equation-Survivor",
+  "visibility": "PUBLIC",
+  "description": "Offline-first 2D Bullet Heaven roguelite survival game with 5 worlds, 8 heroes, 12 weapons with evolutions, multi-phase bosses, permanent skill tree, and pooled 60 FPS combat.",
+  "primary_language": "Kotlin",
+  "default_branch": "main",
+  "topics": [
+    "android",
+    "games",
+    "kotlin"
+  ],
+  "status": "Initial integration; project audit pending",
+  "preserve_existing_architecture": true,
+  "audit_before_modification": true,
+  "no_secrets_in_git": true,
+  "production_deployment_requires_approval": true
+}
